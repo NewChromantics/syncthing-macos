@@ -10,6 +10,7 @@
 @property (nonatomic, strong, readwrite) NSString *arguments;
 @property (nonatomic, strong, readwrite) DaemonProcess *process;
 @property (nonatomic, strong, readwrite) STStatusMonitor *statusMonitor;
+@property (nonatomic, strong, readwrite) STFinderExtensionManager* finderExtensionManager;
 @property (weak) IBOutlet NSMenuItem *toggleAllDevicesItem;
 @property (weak) IBOutlet NSMenuItem *statusMenuItem;
 @property (weak) IBOutlet NSMenuItem *connectionStatusMenuItem;
@@ -28,17 +29,22 @@
 @implementation STAppDelegate
 
 - (void) applicationDidFinishLaunching:(NSNotification *)aNotification {
-    _syncthing = [[XGSyncthing alloc] init];
-
-    [self applicationLoadConfiguration];
-
-    _process = [[DaemonProcess alloc] initWithPath:_executable arguments: _arguments delegate:self];
-    [_process launch];
-
-    _statusMonitor = [[STStatusMonitor alloc] init];
-    _statusMonitor.syncthing = _syncthing;
-    _statusMonitor.delegate = self;
-    [_statusMonitor startMonitoring];
+	_syncthing = [[XGSyncthing alloc] init];
+	
+	[self applicationLoadConfiguration];
+	
+	_process = [[DaemonProcess alloc] initWithPath:_executable arguments: _arguments delegate:self];
+	[_process launch];
+	
+	_statusMonitor = [[STStatusMonitor alloc] init];
+	_statusMonitor.syncthing = _syncthing;
+	_statusMonitor.delegate = self;
+	[_statusMonitor startMonitoring];
+	
+	if (@available(macOS 11.0, *)) 
+	{
+		_finderExtensionManager = [[STFinderExtensionManager alloc] init];
+	}
 }
 
 - (void) clickedFolder:(id)sender {
