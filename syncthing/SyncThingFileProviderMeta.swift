@@ -8,7 +8,7 @@
 import FileProvider
 
 @available(macOS 11.0, *)
-class STFileProvider
+@objc class STFileProvider : NSObject
 {
 	static var identifier = NSFileProviderDomainIdentifier(rawValue: "SyncThingFileProviderDomain")
 	static var domain = NSFileProviderDomain(identifier: identifier, displayName: "SyncThing files")

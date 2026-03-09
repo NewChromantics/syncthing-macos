@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 70;
+	objectVersion = 71;
 	objects = {
 
 /* Begin PBXAggregateTarget section */
@@ -26,10 +26,8 @@
 		298A5C45210DA6C40034B89F /* LocalhostTLSDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 298A5C43210DA6C40034B89F /* LocalhostTLSDelegate.m */; };
 		29AF1BA3210F11BF004212DE /* DaemonProcess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29AFA4CD210F10FA00071E5E /* DaemonProcess.swift */; };
 		BFD29D8B2F5DB36D00D4967F /* SyncThingFileProviderMeta.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD29D8A2F5DB36D00D4967F /* SyncThingFileProviderMeta.swift */; };
-		BFD29D8C2F5DB39C00D4967F /* SyncThingFileProviderMeta.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD29D8A2F5DB36D00D4967F /* SyncThingFileProviderMeta.swift */; };
 		BFD29D8D2F5DB39C00D4967F /* SyncThingFileProviderMeta.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD29D8A2F5DB36D00D4967F /* SyncThingFileProviderMeta.swift */; };
 		BFE1242F2F5DAB9D003A3C1C /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = BFE1242E2F5DAB9D003A3C1C /* Sparkle */; };
-		BFE1243B2F5DADC6003A3C1C /* syncthing-findersync.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BFE124342F5DADC6003A3C1C /* syncthing-findersync.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		BFE124472F5DAF64003A3C1C /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BFE124462F5DAF63003A3C1C /* UniformTypeIdentifiers.framework */; };
 		BFE124532F5DAF64003A3C1C /* syncthing-finderextension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BFE124452F5DAF63003A3C1C /* syncthing-finderextension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		BFE124592F5DB18A003A3C1C /* FinderExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFE124582F5DB13A003A3C1C /* FinderExtension.swift */; };
@@ -56,13 +54,6 @@
 			remoteGlobalIDString = C4A4155F1D0D579D00DC6018;
 			remoteInfo = syncthing;
 		};
-		BFE124392F5DADC6003A3C1C /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = C4A415581D0D579D00DC6018 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = BFE124332F5DADC6003A3C1C;
-			remoteInfo = "syncthing-findersync";
-		};
 		BFE124512F5DAF64003A3C1C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = C4A415581D0D579D00DC6018 /* Project object */;
@@ -80,7 +71,6 @@
 			dstSubfolderSpec = 13;
 			files = (
 				BFE124532F5DAF64003A3C1C /* syncthing-finderextension.appex in Embed Foundation Extensions */,
-				BFE1243B2F5DADC6003A3C1C /* syncthing-findersync.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -110,7 +100,6 @@
 		9A38F8632E80F1B700100A57 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
 		BFD29D8A2F5DB36D00D4967F /* SyncThingFileProviderMeta.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncThingFileProviderMeta.swift; sourceTree = "<group>"; };
 		BFD29D8E2F5DB48B00D4967F /* syncthing.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = syncthing.entitlements; path = syncthing/syncthing.entitlements; sourceTree = "<group>"; };
-		BFE124342F5DADC6003A3C1C /* syncthing-findersync.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "syncthing-findersync.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		BFE124452F5DAF63003A3C1C /* syncthing-finderextension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "syncthing-finderextension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		BFE124462F5DAF63003A3C1C /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT; };
 		BFE124582F5DB13A003A3C1C /* FinderExtension.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = FinderExtension.swift; sourceTree = "<group>"; };
@@ -146,13 +135,6 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		BFE1243C2F5DADC6003A3C1C /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = BFE124332F5DADC6003A3C1C /* syncthing-findersync */;
-		};
 		BFE124542F5DAF64003A3C1C /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
@@ -163,18 +145,11 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		BFE124352F5DADC6003A3C1C /* syncthing-findersync */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (BFE1243C2F5DADC6003A3C1C /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = "syncthing-findersync"; sourceTree = "<group>"; };
+		BFD29DC82F5DBABC00D4967F /* syncthing */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = syncthing; sourceTree = "<group>"; };
 		BFE124482F5DAF64003A3C1C /* syncthing-finderextension */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (BFE124542F5DAF64003A3C1C /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = "syncthing-finderextension"; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		BFE124312F5DADC6003A3C1C /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		BFE124422F5DAF63003A3C1C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -248,8 +223,8 @@
 		C4A415571D0D579D00DC6018 = {
 			isa = PBXGroup;
 			children = (
+				BFD29DC82F5DBABC00D4967F /* syncthing */,
 				BFD29D8E2F5DB48B00D4967F /* syncthing.entitlements */,
-				BFE124352F5DADC6003A3C1C /* syncthing-findersync */,
 				BFE124482F5DAF64003A3C1C /* syncthing-finderextension */,
 				C46261361D578DA800B16BC6 /* Frameworks */,
 				C4576BE71D11E7C00031BCFD /* libobjc.tbd */,
@@ -264,7 +239,6 @@
 			isa = PBXGroup;
 			children = (
 				C4A415601D0D579D00DC6018 /* Syncthing.app */,
-				BFE124342F5DADC6003A3C1C /* syncthing-findersync.appex */,
 				BFE124452F5DAF63003A3C1C /* syncthing-finderextension.appex */,
 			);
 			name = Products;
@@ -326,28 +300,6 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		BFE124332F5DADC6003A3C1C /* syncthing-findersync */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = BFE1243D2F5DADC6003A3C1C /* Build configuration list for PBXNativeTarget "syncthing-findersync" */;
-			buildPhases = (
-				BFE124302F5DADC6003A3C1C /* Sources */,
-				BFE124312F5DADC6003A3C1C /* Frameworks */,
-				BFE124322F5DADC6003A3C1C /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				BFE124352F5DADC6003A3C1C /* syncthing-findersync */,
-			);
-			name = "syncthing-findersync";
-			packageProductDependencies = (
-			);
-			productName = "syncthing-findersync";
-			productReference = BFE124342F5DADC6003A3C1C /* syncthing-findersync.appex */;
-			productType = "com.apple.product-type.app-extension";
-		};
 		BFE124442F5DAF63003A3C1C /* syncthing-finderextension */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = BFE124552F5DAF64003A3C1C /* Build configuration list for PBXNativeTarget "syncthing-finderextension" */;
@@ -384,7 +336,6 @@
 			buildRules = (
 			);
 			dependencies = (
-				BFE1243A2F5DADC6003A3C1C /* PBXTargetDependency */,
 				BFE124522F5DAF64003A3C1C /* PBXTargetDependency */,
 			);
 			name = syncthing;
@@ -405,9 +356,6 @@
 					0B9C6B051F144DF1009C68CA = {
 						CreatedOnToolsVersion = 8.3.3;
 						ProvisioningStyle = Automatic;
-					};
-					BFE124332F5DADC6003A3C1C = {
-						CreatedOnToolsVersion = 26.0.1;
 					};
 					BFE124442F5DAF63003A3C1C = {
 						CreatedOnToolsVersion = 26.0.1;
@@ -438,20 +386,12 @@
 			targets = (
 				C4A4155F1D0D579D00DC6018 /* syncthing */,
 				0B9C6B051F144DF1009C68CA /* syncthing-dmg */,
-				BFE124332F5DADC6003A3C1C /* syncthing-findersync */,
 				BFE124442F5DAF63003A3C1C /* syncthing-finderextension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		BFE124322F5DADC6003A3C1C /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		BFE124432F5DAF63003A3C1C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -505,14 +445,6 @@
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		BFE124302F5DADC6003A3C1C /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				BFD29D8C2F5DB39C00D4967F /* SyncThingFileProviderMeta.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		BFE124412F5DAF63003A3C1C /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -547,11 +479,6 @@
 			isa = PBXTargetDependency;
 			target = C4A4155F1D0D579D00DC6018 /* syncthing */;
 			targetProxy = 0B9C6B091F144DF6009C68CA /* PBXContainerItemProxy */;
-		};
-		BFE1243A2F5DADC6003A3C1C /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = BFE124332F5DADC6003A3C1C /* syncthing-findersync */;
-			targetProxy = BFE124392F5DADC6003A3C1C /* PBXContainerItemProxy */;
 		};
 		BFE124522F5DAF64003A3C1C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -623,103 +550,6 @@
 			};
 			name = Release;
 		};
-		BFE1243E2F5DADC6003A3C1C /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CODE_SIGN_IDENTITY = "-";
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = X52DR36JY2;
-				ENABLE_APP_SANDBOX = YES;
-				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "syncthing-findersync/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "syncthing-findersync";
-				INFOPLIST_KEY_LSUIElement = YES;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Jerry Jacobs. All rights reserved.";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-					"@executable_path/../../../../Frameworks",
-				);
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.0;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.newchromantics.syncthing-macosx.syncthing-findersync";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Debug;
-		};
-		BFE1243F2F5DADC6003A3C1C /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CODE_SIGN_IDENTITY = "-";
-				"CODE_SIGN_IDENTITY[sdk=*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = X52DR36JY2;
-				ENABLE_APP_SANDBOX = YES;
-				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "syncthing-findersync/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "syncthing-findersync";
-				INFOPLIST_KEY_LSUIElement = YES;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Jerry Jacobs. All rights reserved.";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-					"@executable_path/../../../../Frameworks",
-				);
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.0;
-				MTL_FAST_MATH = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.newchromantics.syncthing-macosx.syncthing-findersync";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Release;
-		};
 		BFE124562F5DAF64003A3C1C /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -757,6 +587,7 @@
 				MTL_FAST_MATH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.newchromantics.syncthing-macosx.syncthing-finderextension";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
 				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
@@ -804,6 +635,7 @@
 				MTL_FAST_MATH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.newchromantics.syncthing-macosx.syncthing-finderextension";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
 				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -815,6 +647,8 @@
 		};
 		C4A4156F1D0D579D00DC6018 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = BFD29DC82F5DBABC00D4967F /* syncthing */;
+			baseConfigurationReferenceRelativePath = SyncThing.xcconfig;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = YES;
 				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
@@ -874,6 +708,8 @@
 		};
 		C4A415701D0D579D00DC6018 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = BFD29DC82F5DBABC00D4967F /* syncthing */;
+			baseConfigurationReferenceRelativePath = SyncThing.xcconfig;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = YES;
 				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
@@ -953,6 +789,7 @@
 				PRODUCT_NAME = Syncthing;
 				PROVISIONING_PROFILE = "";
 				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
 				SEPARATE_STRIP = NO;
 				SWIFT_OBJC_BRIDGING_HEADER = "syncthing/syncthing-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -988,6 +825,7 @@
 				PRODUCT_NAME = Syncthing;
 				PROVISIONING_PROFILE = "";
 				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
 				SEPARATE_STRIP = YES;
 				SWIFT_OBJC_BRIDGING_HEADER = "syncthing/syncthing-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
@@ -1003,15 +841,6 @@
 			buildConfigurations = (
 				0B9C6B071F144DF1009C68CA /* Debug */,
 				0B9C6B081F144DF1009C68CA /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		BFE1243D2F5DADC6003A3C1C /* Build configuration list for PBXNativeTarget "syncthing-findersync" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				BFE1243E2F5DADC6003A3C1C /* Debug */,
-				BFE1243F2F5DADC6003A3C1C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

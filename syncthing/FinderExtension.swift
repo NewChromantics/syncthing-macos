@@ -14,13 +14,17 @@ import FileProvider
 {
 	override init()
 	{
+		//let x = NSFileProviderManager.init(for: STFileProvider.domain)
 		NSFileProviderManager.add(STFileProvider.domain)
 		{
 			error in
-			print("Provider doman added")
 			if let error
 			{
 				print("Error adding domain; \(error.localizedDescription)")
+			}
+			else
+			{
+				print("Provider doman added")
 			}
 		}
 	}

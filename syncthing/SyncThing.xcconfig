@@ -1,0 +1,11 @@
+//
+//  SyncThing.xcconfig
+//  syncthing
+//
+//  Created by Graham Reeves on 08/03/2026.
+//  Copyright © 2026 Jerry Jacobs. All rights reserved.
+//
+
+//	this is automatic in xcode for the targets, but it still needs to be correct in the
+//	file provider/extension info.plist
+SYNCTHING_APPGROUP=group.syncthing
